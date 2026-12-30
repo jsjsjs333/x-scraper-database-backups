@@ -1,11 +1,11 @@
 X-Scraper Database Backup
 ==========================
-Backup Date: 2026-12-29 02:18:28 UTC
-Backup File: data_backup_20261229_021828.zip
+Backup Date: 2026-12-30 02:11:40 UTC
+Backup File: data_backup_20261230_021140.zip
 Records: 1294
 File Size: 5.4M
 Source: jsjsjs333/x-scraper
-Workflow: https://github.com/jsjsjs333/x-scraper/actions/runs/52431970652
+Workflow: https://github.com/jsjsjs333/x-scraper/actions/runs/52660693578
 
 To decrypt:
-unzip -p YOUR_PASSWORD data_backup_20261229_021828.zip
+unzip -p YOUR_PASSWORD data_backup_20261230_021140.zip
